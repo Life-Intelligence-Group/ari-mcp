@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lifeintelligencegroup/ari-chief-of-staff",
+  "title": "Ari AI Chief of Staff",
+  "description": "AI Chief of Staff for goals, tasks, notes, My Business workspaces, company files, and AI teams.",
+  "version": "1.0.0",
+  "websiteUrl": "https://askariapp.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ari.lifeintelligencegroup.com/mcp"
+    }
+  ]
+}
